@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "523216386707",
+    "project_id": "frbseauth",
+    "storage_bucket": "frbseauth.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:523216386707:android:b39aae2bc6840ee2da2b66",
+        "android_client_info": {
+          "package_name": "com.example.my_firebase_auth_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCqe47xHSuF2lyeG8v3ojTpGi4LVj7LG4g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

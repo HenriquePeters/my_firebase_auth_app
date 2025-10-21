@@ -1,0 +1,26 @@
+name: my_firebase_auth_app
+description: App Flutter com login, registro e logout integrado ao Firebase Auth.
+publish_to: "none"
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # Firebase (versões compatíveis com Flutter 3.32 e Dart 3.8)
+  firebase_core: ^3.4.0
+  firebase_auth: ^5.3.1
+
+  # Gerenciador de estado
+  provider: ^6.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
